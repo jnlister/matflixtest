@@ -1,0 +1,10 @@
+{
+  "appId": "com.matflix.app",
+  "appName": "Matflix",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "hostname": "matflix.example.com"
+  },
+  "backgroundColor": "#141414"
+}
